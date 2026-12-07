@@ -1,0 +1,1 @@
+window.SEED = {"customers": [{"id": "DEMO-01", "name": "示例激光维修商", "country": "德国", "priority": "A", "type": "工业激光维修", "products": "保护镜片、切割喷嘴", "status": "待发送", "next": "确认常用切割头型号。", "first": "", "last": "", "due": "", "reply": ""}], "activity": []};
